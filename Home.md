@@ -1,0 +1,1 @@
+Welcome to the wiki for the **Timeline of COVID-19 in Canada**, a component of the **[What Happened? COVID-19 in Canada](https://whathappened.coronavirus.icu/)** project.
