@@ -1,31 +1,29 @@
-# List of data sources
-
 This page contains a list of data sources for each province/territory, as well as the information contained in the data source (as well as other pertinent information, such as the time period covered).
 
-## Alberta (AB)
+# Alberta (AB)
 
-## British Columbia (BC)
+# British Columbia (BC)
 
-## Canada (CAN)
+# Canada (CAN)
 
-## Manitoba (MB)
+# Manitoba (MB)
 
-## New Brunswick (NB)
+# New Brunswick (NB)
 
-## Newfoundland and Labrador (NL)
+# Newfoundland and Labrador (NL)
 
-## Nova Scotia (NS)
+# Nova Scotia (NS)
 
-## Northwest Territories (NT)
+# Northwest Territories (NT)
 
-## Nunavut (NU)
+# Nunavut (NU)
 
-## Ontario (ON)
+# Ontario (ON)
 
-## Prince Edward Island (PE)
+# Prince Edward Island (PE)
 
-## Quebec (QC)
+# Quebec (QC)
 
-## Saskatchewan (SK)
+# Saskatchewan (SK)
 
-## Yukon (YT)
+# Yukon (YT)
